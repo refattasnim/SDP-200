@@ -235,28 +235,26 @@ The page address stays the same: the current step is remembered in the Flask **s
 ```
 ================================================
     TRAVEL AGENCY  -  Booking Confirmation
-             BOOKING ID : BK63022
+             BOOKING ID : BK89714
 ================================================
   CUSTOMER
   Name        : Refat Tasnim
-  Mobile      : 01712345678
+  Mobile      : 01401609554
   Email       : refat@gmail.com
   Address     : Mirpur, Dhaka
 ------------------------------------------------
   TRIP DETAILS
-  Travel date : 30-12-2026
+  Travel date : 29-12-2026
   Destination : Cox Bazar
-  Vehicle     : Train (10 seats)
-  Hotel       : Sayeman Beach Resort
-  Rooms       : Double x 1, Family x 2
+  Vehicle     : Train (2 seats)
+  Hotel       : Sea Pearl Beach Resort & Spa
+  Rooms       : Double x 1
 ------------------------------------------------
   PAYMENT
-  Train x 10 @ 800                     8000 BDT
-  Transport discount (10%)            - 800 BDT
+  Train x 2 @ 800                      1600 BDT
   Double room x 1 @ 3500               3500 BDT
-  Family room x 2 @ 5000              10000 BDT
 ------------------------------------------------
-  TOTAL                               20700 BDT
+  TOTAL                                5100 BDT
 ================================================
   Please keep this voucher and show your Booking ID at check-in.
 ================================================
@@ -288,7 +286,7 @@ The page address stays the same: the current step is remembered in the Flask **s
 
 ## 👨‍💻 Authors
 
-Refat Tasnim · Sadika Tabassum · Sayem · Adnan · Jahid
+Refat Tasnim · Sadika Tabassum · Sayem All Imam · Md. Adnan Sami · Md. Jahid Hasan
 Department of Computer Science and Engineering, BUBT
 
 GitHub: [@refattasnim](https://github.com/refattasnim)
